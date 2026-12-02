@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     kotlin("kapt") version "2.4.21"
     alias(libs.plugins.runvelocity)
     alias(libs.plugins.idea.ext)
